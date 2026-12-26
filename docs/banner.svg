@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="ARA 4322 Chronicler TV Series">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#92400e"/>
+      <stop offset="0.55" stop-color="#b91c1c"/>
+      <stop offset="1" stop-color="#7c2d12"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <circle cx="1040" cy="60" r="130" fill="#ffffff" opacity="0.14"/>
+  <circle cx="120" cy="270" r="100" fill="#ffffff" opacity="0.12"/>
+  <text x="80" y="125" font-family="Arial, sans-serif" font-size="76" font-weight="700" fill="#ffffff">ARA 4322</text>
+  <text x="84" y="185" font-family="Arial, sans-serif" font-size="38" fill="#fef3c7">Chronicler · TV Series</text>
+  <text x="84" y="235" font-family="Arial, sans-serif" font-size="24" fill="#fee2e2">Crystal core · local-first · EN / PT / ES</text>
+</svg>
